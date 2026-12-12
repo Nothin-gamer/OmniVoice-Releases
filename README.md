@@ -1,8 +1,8 @@
 # OmniVoice AI — Official Releases (Android & Windows)
 
-> **Latest Release:** `v1.0.39` (versionCode `49`) · Updated `2026-12-12 13:54 UTC` · [Release Notes](https://github.com/Nothin-gamer/OmniVoice-Releases/releases/tag/v1.0.39)
-> - Android APK SHA-256: `f3ef6283545a44385f0749de85d6cb26c866838956f96d7ca4e541fed73f757c`
-> - Windows Setup EXE SHA-256: `6d1b9e2d5e2e5f875dcfd58bbec34d35d186e3b60a484b2ceeb31820b18f8240`
+> **Latest Release:** `v1.0.40` (versionCode `50`) · Updated `2026-12-12 15:30 UTC` · [Release Notes](https://github.com/Nothin-gamer/OmniVoice-Releases/releases/tag/v1.0.40)
+> - Android APK SHA-256: `5ef00891059137868e050d1904334a582e65329e5f7feae39c8af4db1d1e4017`
+> - Windows Setup EXE SHA-256: `433ee8d6cf03254abd0f4903fab92b4b6b8d1f85bf093387f7168088529c5871`
 
 Welcome to the official public release channel for **OmniVoice AI** — a hands-free voice & automation assistant with compound multi-app workflows, custom macros, persistent memory, themed Glass HUD, and in-app updates for both **Android** and **Windows 10/11**.
 
